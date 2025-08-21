@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adhithya B — ECE Portfolio (PCB Theme)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- PCB BG layers -->
+  <div class="pcb-wrap" aria-hidden="true"></div>
+  <svg id="pcb" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+    <g opacity=".9">
+      <circle class="pad" cx="80" cy="90" r="3"/>
+      <circle class="pad" cx="1120" cy="120" r="3"/>
+      <circle class="pad" cx="980" cy="680" r="3"/>
+      <circle class="pad" cx="220" cy="640" r="3"/>
+    </g>
+    <path class="trace" d="M80,140 H350 Q380,140 380,170 V260 Q380,290 410,290 H760 Q790,290 790,320 V420 Q790,450 820,450 H1080" />
+    <path class="trace dim" d="M110,700 H420 Q450,700 450,670 V600 Q450,570 480,570 H720 Q750,570 750,540 V460 Q750,430 780,430 H1040" />
+    <path class="trace" d="M60,350 H260 Q290,350 290,320 V250 Q290,220 320,220 H560 Q590,220 590,250 V330 Q590,360 620,360 H920" />
+    <path class="trace dim" d="M1140,300 H860 Q830,300 830,270 V200 Q830,170 800,170 H520 Q490,170 490,140 V90 Q490,60 460,60 H240" />
+    <circle class="via" cx="380" cy="260" r="6"/>
+    <circle class="via" cx="750" cy="540" r="6"/>
+    <circle class="via" cx="590" cy="250" r="6"/>
+    <circle class="via" cx="830" cy="270" r="6"/>
+  </svg>
+
+  <header>
+    <nav class="nav">
+      <div class="brand">ad.<span>pcb</span></div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internships">Internships</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" id="about">
+      <div class="card">
+        <div class="role">ECE • Embedded • IoT</div>
+        <h1>Adhithya B</h1>
+        <p class="muted">
+          Dedicated ECE student with hands-on experience in embedded systems and IoT.
+          Passionate about building practical electronics, sensor interfacing, and clean UIs.
+        </p>
+        <div class="tags">
+          <span class="tag">Embedded C/C++</span>
+          <span class="tag">Arduino/ESP32</span>
+          <span class="tag">LoRaWAN</span>
+          <span class="tag">Digital Electronics</span>
+          <span class="tag">PCB Basics</span>
+        </div>
+        <div class="actions">
+          <a class="btn" href="#projects">View Projects</a>
+        </div>
+      </div>
+      <div class="avatar card">
+        <div class="chip-frame">
+          <img src="https://via.placeholder.com/300x300.png?text=Adhithya+B" alt="Adhithya B">
+        </div>
+      </div>
+    </section>
+
+    <!-- Content grid -->
+    <section class="grid" aria-label="content">
+      <div class="card col-8" id="education">
+        <h2>Education</h2>
+        <div class="list">
+          <div class="item">
+            <div class="top"><strong>B.E. — ECE, PSR Engineering College, Sivakasi</strong><span class="muted">CGPA: 7.4</span></div>
+          </div>
+          <div class="item"><strong>HSC</strong> — GS Hindu Boys Hr. Sec. School, Srivilliputtur <span class="muted">(70.5%)</span></div>
+          <div class="item"><strong>SSLC</strong> — GS Hindu Boys Hr. Sec. School, Srivilliputtur <span class="muted">(70.6%)</span></div>
+        </div>
+      </div>
+
+      <div class="card col-4" id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+          <span class="chip">Embedded C/C++</span>
+          <span class="chip">Electronics Fundamentals</span>
+          <span class="chip">Digital Electronics</span>
+          <span class="chip">Sensor Interfacing</span>
+          <span class="chip">Circuit Design</span>
+        </div>
+      </div>
+
+      <div class="card col-6" id="projects">
+        <h2>Projects</h2>
+        <div class="list">
+          <div class="item">
+            <div class="top"><strong>Self-Powered Waterborne Debris Collector</strong><span class="muted">Arduino, Solar, BT</span></div>
+            <div class="muted">Solar-powered boat with Arduino UNO for debris removal, Bluetooth control, DC gear motors, TP4056 charge module.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card col-6" id="internships">
+        <h2>Internships</h2>
+        <div class="list">
+          <div class="item">
+            <div class="top"><strong>Advanced Embedded System & IoT Technology — NSIC, Chennai</strong><span class="muted">Jul–Aug 2024</span></div>
+            <ul class="muted" style="margin:8px 0 0 14px">
+              <li>Microcontroller programming for embedded apps</li>
+              <li>Hands-on with IoT platforms</li>
+              <li>Contributed to IoT mini-projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card col-12" id="certifications">
+        <h2>Certifications</h2>
+        <div class="list">
+          <div class="item"><strong>Introduction to IoT — NPTEL</strong> <span class="muted">(Dec 2024)</span></div>
+        </div>
+      </div>
+
+      <div class="card col-12" id="contact">
+        <h2>Contact</h2>
+        <div class="muted">
+          <p><b>Phone:</b> +91 9500393900</p>
+          <p><b>Email:</b> adhithya2401@gmail.com</p>
+          <p><b>Address:</b> 110, Thiruvalluvar Nagar, Madurai Main Road, Srivilliputtur, Virudhunagar - 626125</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Adhithya B — PCB Themed Portfolio
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
